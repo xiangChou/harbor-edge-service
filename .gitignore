@@ -1,0 +1,8 @@
+.env
+*.env
+rootfs/etc/app/feed/
+rootfs/usr/local/bin/core
+rootfs/usr/local/bin/edge
+rootfs/usr/local/bin/refresh
+__pycache__/
+*.pyc
